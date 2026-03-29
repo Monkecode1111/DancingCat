@@ -1,0 +1,30 @@
+<Window xmlns="https://github.com/avaloniaui"
+		xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+		xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+		xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+		mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+		x:Class="Dancingcat.MainWindow"
+		Title="Dancingcat">
+
+	<Window.Background>
+		<ImageBrush Source="Assets/Replicat3.jpg"
+					Stretch="UniformToFill"
+					Opacity="1.0"/>
+	</Window.Background>
+
+
+	<StackPanel>
+		<Image Name="imgDisplay" Width="400" Height="300" Margin="0,10,0,0"/>
+
+
+		<Button Foreground="Green" Opacity="59" Click="Button_Click">CLick me to make the cat dance</Button>
+
+
+		<Image x:Name="Dancingcat" Width="500" Height="500"/>
+
+
+
+	</StackPanel>
+
+
+</Window>
